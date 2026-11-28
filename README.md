@@ -7,6 +7,8 @@ JinenLab の公開ページ（GitHub Pages）。`https://aki-559.github.io/jinen
 | `index.html` | トップ（App Store のマーケティング URL） |
 | `blackjack-dojo/privacy/`・`privacy/en/` | ブラックジャック道場（Hit or Stand?）のプライバシーポリシー |
 | `blackjack-dojo/support/`・`support/en/` | サポート・お問い合わせ |
+| `xploit-poker/privacy/`・`privacy/en/` | Xploit Poker のプライバシーポリシー |
+| `xploit-poker/support/`・`support/en/` | Xploit Poker のサポート・お問い合わせ |
 | `blackjack-dojo/app-config*.json` | アップデートの案内の設定（アプリが読み込む） |
 | `assets/style.css` | ページの共通スタイル |
 
