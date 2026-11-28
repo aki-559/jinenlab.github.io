@@ -1,4 +1,4 @@
-# アップデートの設定ファイル（blackjack-dojo/app-config*.json）の書き方を確かめる。
+# アップデートの設定ファイル（blackjack-dojo/app-config*.json・xploit-poker/app-config*.json）の書き方を確かめる。
 # 読めない JSON は、アプリでは「案内なし」として扱われ、強制アップデートが何も言われずに効かなくなるため。
 name: Validate app config
 
@@ -19,6 +19,8 @@ jobs:
           FILES = [
               "blackjack-dojo/app-config.json",
               "blackjack-dojo/app-config.debug.json",
+              "xploit-poker/app-config.json",
+              "xploit-poker/app-config.debug.json",
           ]
           VERSION = re.compile(r"^\d+\.\d+\.\d+$")
           errors = []
