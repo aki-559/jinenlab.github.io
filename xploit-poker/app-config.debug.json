@@ -1,6 +1,6 @@
 {
   "ios": {
-    "minimumVersion": "0.0.0",
+    "minimumVersion": "999.0.0",
     "recommendedVersion": "999.0.0"
   }
 }
